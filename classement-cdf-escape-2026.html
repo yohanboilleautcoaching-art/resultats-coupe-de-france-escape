@@ -264,47 +264,50 @@ const GLOBAL_SCORES = [
 const ROOMS = [
   {
     id: 'pierre-maudite', title: 'La Pierre Maudite', org: 'Projet Dédale',
+    extraCols: [{ key: 'quete', label: 'Points de quête' }],
     results: [
-      { name: 'Enigmateam',             time: 45, hints: 0, score: 36 },
-      { name: 'Escape Groom',           time: 47, hints: 0, score: 36 },
-      { name: 'Les lapins naturistes',  time: 51, hints: 0, score: 31 },
-      { name: 'JAVA.exe',               time: 59, hints: 0, score: 24 },
-      { name: 'Les Secrets du Sablier', time: 59, hints: 0, score: 24 },
-      { name: 'Les gueux',              time: 48, hints: 0, score: 34 },
-      { name: 'Run Out The Roses',      time: 63, hints: 0, score: 20 },
-      { name: 'Les Poirôses',           time: 69, hints: 0, score: 13 },
-      { name: "C'est qui le patron ?",  time: 80, hints: 2, score: 0  },
-      { name: 'Les Foufous de Chocho',  time: 79, hints: 1, score: 0  },
+      { name: 'Enigmateam',             time: 45, hints: 0, score: 36, quete: 1 },
+      { name: 'Escape Groom',           time: 47, hints: 0, score: 36, quete: 3 },
+      { name: 'Les gueux',              time: 48, hints: 0, score: 34, quete: 2 },
+      { name: 'Les lapins naturistes',  time: 51, hints: 0, score: 31, quete: 2 },
+      { name: 'JAVA.exe',               time: 59, hints: 0, score: 24, quete: 3 },
+      { name: 'Les Secrets du Sablier', time: 59, hints: 0, score: 24, quete: 3 },
+      { name: 'Run Out The Roses',      time: 63, hints: 0, score: 20, quete: 3 },
+      { name: 'Les Poirôses',           time: 69, hints: 0, score: 13, quete: 2 },
+      { name: "C'est qui le patron ?",  time: 80, hints: 2, score: 0,  quete: 3 },
+      { name: 'Les Foufous de Chocho',  time: 79, hints: 1, score: 0,  quete: 0 },
     ]
   },
   {
     id: 'sabotage', title: 'Sabotage', org: 'Projet Dédale',
+    extraCols: [{ key: 'quete', label: 'Points de quête' }],
     results: [
-      { name: 'Enigmateam',             time: 58, hints: 0, score: 32 },
-      { name: 'Run Out The Roses',      time: 59, hints: 0, score: 33 },
-      { name: 'Les gueux',              time: 61, hints: 1, score: 22 },
-      { name: 'JAVA.exe',               time: 61, hints: 0, score: 22 },
-      { name: 'Les Secrets du Sablier', time: 66, hints: 2, score: 17 },
-      { name: 'Les Poirôses',           time: 68, hints: 1, score: 12 },
-      { name: 'Les lapins naturistes',  time: 76, hints: 1, score: 0  },
-      { name: 'Escape Groom',           time: 72, hints: 1, score: 6  },
-      { name: 'Les Foufous de Chocho',  time: 80, hints: 1, score: 0  },
-      { name: "C'est qui le patron ?",  time: 89, hints: 2, score: 0  },
+      { name: 'Run Out The Roses',      time: 59, hints: 0, score: 33, quete: 7  },
+      { name: 'Enigmateam',             time: 58, hints: 0, score: 32, quete: 5  },
+      { name: 'Les gueux',              time: 61, hints: 0, score: 22, quete: 0  },
+      { name: 'JAVA.exe',               time: 61, hints: 0, score: 22, quete: 0  },
+      { name: 'Les Secrets du Sablier', time: 66, hints: 2, score: 17, quete: 13 },
+      { name: 'Les Poirôses',           time: 68, hints: 1, score: 12, quete: 5  },
+      { name: 'Escape Groom',           time: 72, hints: 1, score: 6,  quete: 3  },
+      { name: "C'est qui le patron ?",  time: 89, hints: 2, score: 0,  quete: 4  },
+      { name: 'Les lapins naturistes',  time: 76, hints: 1, score: 0,  quete: 0  },
+      { name: 'Les Foufous de Chocho',  time: 80, hints: 1, score: 0,  quete: 0  },
     ]
   },
   {
     id: 'braqueurs', title: 'Braqueurs Amateurs', org: 'Enigma',
+    extraCols: [{ key: 'coffres', label: 'Coffres ouverts' }],
     results: [
-      { name: 'Enigmateam',             time: 41, hints: 0, score: 53 },
-      { name: 'Les Secrets du Sablier', time: 49, hints: 0, score: 43.5 },
-      { name: 'JAVA.exe',               time: 53, hints: 0, score: 41 },
-      { name: 'Les gueux',              time: 54, hints: 0, score: 40 },
-      { name: 'Run Out The Roses',      time: 55, hints: 1, score: 28 },
-      { name: 'Escape Groom',           time: 55, hints: 0, score: 38 },
-      { name: "C'est qui le patron ?",  time: 56, hints: 0, score: 36 },
-      { name: 'Les lapins naturistes',  time: 55, hints: 2, score: 22 },
-      { name: 'Les Poirôses',           time: 60, hints: 2, score: 18.5 },
-      { name: 'Les Foufous de Chocho',  time: 60, hints: 2, score: 16.5 },
+      { name: 'Enigmateam',             time: 41, hints: 0, score: 53,   coffres: 58 },
+      { name: 'Les Secrets du Sablier', time: 49, hints: 0, score: 43.5, coffres: 57 },
+      { name: 'JAVA.exe',               time: 53, hints: 0, score: 41,   coffres: 58 },
+      { name: 'Les gueux',              time: 54, hints: 0, score: 40,   coffres: 58 },
+      { name: 'Run Out The Roses',      time: 55, hints: 1, score: 28,   coffres: 58 },
+      { name: 'Escape Groom',           time: 55, hints: 0, score: 38,   coffres: 58 },
+      { name: "C'est qui le patron ?",  time: 56, hints: 0, score: 36,   coffres: 58 },
+      { name: 'Les lapins naturistes',  time: 55, hints: 2, score: 22,   coffres: 58 },
+      { name: 'Les Poirôses',           time: 60, hints: 2, score: 18.5, coffres: 57 },
+      { name: 'Les Foufous de Chocho',  time: 60, hints: 2, score: 16.5, coffres: 55 },
     ]
   },
   {
@@ -416,6 +419,7 @@ function buildRooms() {
     const winner = noHints.length > 0 ? noHints[0] : [...room.results].sort((a,b) => a.time - b.time)[0];
     const card = document.createElement('div');
     card.className = 'room-card';
+    const extraHeaders = (room.extraCols || []).map(c => `<th style="text-align:center">${c.label}</th>`).join('');
     card.innerHTML = `
       <div class="room-header">
         <div>
@@ -428,7 +432,7 @@ function buildRooms() {
         <thead>
           <tr>
             <th>Rang</th><th>Équipe</th><th>Temps</th>
-            <th style="text-align:center">Indices</th><th style="text-align:right">Score</th>
+            <th style="text-align:center">Indices</th>${extraHeaders}<th style="text-align:right">Score</th>
           </tr>
         </thead>
         <tbody id="tbody-${room.id}"></tbody>
@@ -464,11 +468,13 @@ function buildRooms() {
         scoreHTML = `<span class="secret-badge">Confidentiel</span>`;
       }
 
+      const extraCells = (room.extraCols || []).map(c => `<td style="text-align:center;font-weight:600;color:var(--blue)">${entry[c.key] !== undefined ? entry[c.key] : '—'}</td>`).join('');
       tr.innerHTML = `
         <td class="rank-cell">${rankHTML}</td>
         <td class="team-name-cell">${nameHTML}</td>
         <td><span class="time-val">${entry.time} min</span></td>
         <td style="text-align:center">${hintsHTML}</td>
+        ${extraCells}
         <td style="text-align:right">${scoreHTML}</td>`;
       tbody.appendChild(tr);
     });
